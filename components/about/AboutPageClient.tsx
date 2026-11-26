@@ -224,7 +224,7 @@ export default function AboutPageClient({ clickLabel, children }: { clickLabel: 
                         >
                             <img
                                 src={lightboxImages[lightboxIndex]}
-                                alt="Enlarged view"
+                                alt={`Kika Rajić Slika ${lightboxIndex + 1}`}
                                 className="max-w-full max-h-[85vh] object-contain rounded-2xl shadow-2xl pointer-events-none"
                             />
                         </motion.div>

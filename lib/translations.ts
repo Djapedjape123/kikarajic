@@ -13,6 +13,12 @@ export const translations = {
       studio: 'Studio',
       kursevi: 'Kursevi'
     },
+    // opisi za Google rezultate (meta description), do ~155 znakova
+    seo: {
+      homeTitle: "Kika Rajić Studio | Šminkanje, frizure i sprej ten, Novi Sad",
+      home: "Kika Rajić Studio u Novom Sadu: profesionalno šminkanje, svečane frizure, sprej ten i edukacije šminkanja. Zakažite termin putem Instagrama.",
+      kursevi: "Online kursevi šminkanja Kike Rajić - učite profesionalne tehnike od kuće, svojim tempom, na srpskom ili engleskom.",
+    },
     brands: {
       title: "Brendovi sa kojima sarađujem",
       insta:"Zakaži svoj termin ovde"
@@ -84,6 +90,11 @@ export const translations = {
       educations: 'Educations',
       studio: 'Studio',
       kursevi:'Courses'
+    },
+    seo: {
+      homeTitle: "Kika Rajić Studio | Makeup, Hairstyling & Spray Tan, Novi Sad",
+      home: "Kika Rajić Studio in Novi Sad, Serbia: professional makeup, formal hairstyles, spray tan and makeup training. Book your appointment via Instagram.",
+      kursevi: "Online makeup courses by Kika Rajić - learn professional techniques at home, at your own pace, in Serbian or English.",
     },
     brands: {
       title: "Brands I collaborate with",

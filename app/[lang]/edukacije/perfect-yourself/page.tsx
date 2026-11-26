@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 // motion.* su male klijentske komponente (components/motion/elements.tsx) koje server stranica sme da koristi - animacije ostaju iste
 import * as motion from "@/components/motion/elements";
@@ -114,7 +115,8 @@ const t = {
 // samo naslov taba; ostatak SEO-a ide u završnu SEO fazu
 export async function generateMetadata({ params }: PageProps<"/[lang]/edukacije/perfect-yourself">): Promise<Metadata> {
   const { lang } = await params;
-  return { title: `${(lang === "en" ? t.EN : t.SR).title} | Kika Rajić` };
+  const c = lang === "en" ? t.EN : t.SR;
+  return pageMeta(lang, "/edukacije/perfect-yourself", `${c.title} | Kika Rajić`, c.subtitle);
 }
 
 // Server komponenta: tekst stiže kao gotov HTML (nije u JS-u), jezik se čita iz adrese (/sr ili /en)
@@ -279,13 +281,13 @@ export default async function PerfectYourselfPage({ params }: PageProps<"/[lang]
         {/* TODO: Zameni src atribute sa svojim Cloudinary linkovima za Perfect Yourself */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="aspect-[4/5] rounded-3xl overflow-hidden shadow-md">
-            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1790101159/225FFE36-1C38-4826-8C9F-DDD9E3D02AB7.JPG_nwbs3x.jpg", 700)} alt="Atmosfera 1" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1790101159/225FFE36-1C38-4826-8C9F-DDD9E3D02AB7.JPG_nwbs3x.jpg", 700)} alt={`${content.title} - Kika Rajić Studio, fotografija 1`} loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="aspect-[4/5] rounded-3xl overflow-hidden shadow-md sm:mt-8">
-            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1790101149/IMG_2369.JPG_iuvksi.jpg", 700)} alt="Atmosfera 2" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1790101149/IMG_2369.JPG_iuvksi.jpg", 700)} alt={`${content.title} - Kika Rajić Studio, fotografija 2`} loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }} className="aspect-[4/5] rounded-3xl overflow-hidden shadow-md">
-            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1790101132/IMG_2367.JPG_cqg2r7.jpg", 700)} alt="Atmosfera 3" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1790101132/IMG_2367.JPG_cqg2r7.jpg", 700)} alt={`${content.title} - Kika Rajić Studio, fotografija 3`} loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
           </motion.div>
         </div>
       </section>

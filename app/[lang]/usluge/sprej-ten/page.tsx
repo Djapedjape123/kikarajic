@@ -1,13 +1,14 @@
+import { pageMeta } from "@/lib/seo";
+import { SPRAY_TAN } from "@/lib/services/sprayTan";
 import type { Metadata } from "next";
 import SprayTanPage from "@/components/services/SprayTanPage";
 import { translations } from "@/lib/translations";
 
-// samo naslov taba; ostatak SEO-a ide u završnu SEO fazu
 export async function generateMetadata({ params }: PageProps<"/[lang]/usluge/sprej-ten">): Promise<Metadata> {
   const { lang } = await params;
-  const name = translations[lang === "en" ? "EN" : "SR"].nav.sprayTan;
+  const L = lang === "en" ? "EN" : "SR";
 
-  return { title: `${name} | Kika Rajić` };
+  return pageMeta(lang, "/usluge/sprej-ten", `${translations[L].nav.sprayTan} | Kika Rajić`, SPRAY_TAN[L].subtitle);
 }
 
 export default function SprejTenPage() {

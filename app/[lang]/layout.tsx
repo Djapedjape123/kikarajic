@@ -10,11 +10,12 @@ import LoadingScreen from "@/components/LoadingScreen";
 import Navbar from "@/components/Navbar";
 import InstagramFloatButton from "@/components/InstagramFloatButton"; // dugem za insta
 import Footer from "@/components/Footer";
+import { SITE_URL } from "@/lib/seo";
 
+// rezervni naslov; svaka stranica daje svoj naslov, opis i linkove kroz pageMeta (lib/seo.ts)
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Kika Rajić | Studio",
-  description: "Profesionalno šminkanje, frizure i sprej ten",
-  
 };
 
 // pravi obe verzije svake stranice unapred: /sr/... i /en/...

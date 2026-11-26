@@ -1,15 +1,15 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import AboutPageClient from "@/components/about/AboutPageClient";
 import { luxurious } from "@/lib/fonts";
 import { translations } from "@/lib/translations";
 
-// samo naslov taba; ostatak SEO-a ide u završnu SEO fazu
 export async function generateMetadata({ params }: PageProps<"/[lang]/o-meni">): Promise<Metadata> {
     const { lang } = await params;
-    const name = translations[lang === "en" ? "EN" : "SR"].nav.about;
+    const t = translations[lang === "en" ? "EN" : "SR"];
 
-    return { title: `${name} | Kika Rajić` };
+    return pageMeta(lang, "/o-meni", `${t.nav.about} | Kika Rajić`, t.about.p1);
 }
 
 // Server komponenta: tekst stiže kao gotov HTML (nije u JS-u), jezik se čita iz adrese (/sr ili /en).

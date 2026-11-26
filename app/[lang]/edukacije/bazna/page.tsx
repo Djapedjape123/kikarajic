@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 // motion.* su male klijentske komponente (components/motion/elements.tsx) koje server stranica sme da koristi - animacije ostaju iste
 import * as motion from "@/components/motion/elements";
@@ -115,7 +116,8 @@ const t = {
 // samo naslov taba; ostatak SEO-a ide u završnu SEO fazu
 export async function generateMetadata({ params }: PageProps<"/[lang]/edukacije/bazna">): Promise<Metadata> {
   const { lang } = await params;
-  return { title: `${(lang === "en" ? t.EN : t.SR).title} | Kika Rajić` };
+  const c = lang === "en" ? t.EN : t.SR;
+  return pageMeta(lang, "/edukacije/bazna", `${c.title} | Kika Rajić`, c.subtitle);
 }
 
 // Server komponenta: tekst stiže kao gotov HTML (nije u JS-u), jezik se čita iz adrese (/sr ili /en)
@@ -135,7 +137,7 @@ export default async function BaznaEdukacijaPage({ params }: PageProps<"/[lang]/
             <source media="(min-width: 768px)" srcSet={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788807802/IMG_0606.JPG_jvxare.jpg", 1600)} />
             <img
               src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1790101132/IMG_2367.JPG_cqg2r7.jpg", 800)}
-              alt="Škola šminkanja"
+              alt={content.title}
               fetchPriority="high"
               className="w-full h-full object-cover object-top"
             />
@@ -280,13 +282,13 @@ export default async function BaznaEdukacijaPage({ params }: PageProps<"/[lang]/
         {/* TODO: Zameni src atribute sa svojim Cloudinary linkovima */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="aspect-[4/5] rounded-3xl overflow-hidden shadow-md">
-            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788807736/IMG_5148.JPG_beawel.jpg", 700)} alt="Atmosfera 1" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788807736/IMG_5148.JPG_beawel.jpg", 700)} alt={`${content.title} - Kika Rajić Studio, fotografija 1`} loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="aspect-[4/5] rounded-3xl overflow-hidden shadow-md sm:mt-8">
-            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788807709/IMG_5293.JPG_edc1nn.jpg", 700)} alt="Atmosfera 2" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788807709/IMG_5293.JPG_edc1nn.jpg", 700)} alt={`${content.title} - Kika Rajić Studio, fotografija 2`} loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }} className="aspect-[4/5] rounded-3xl overflow-hidden shadow-md">
-            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788807781/IMG_1327.JPG_oqizoy.jpg", 700)} alt="Atmosfera 3" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <img src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788807781/IMG_1327.JPG_oqizoy.jpg", 700)} alt={`${content.title} - Kika Rajić Studio, fotografija 3`} loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
           </motion.div>
         </div>
       </section>
