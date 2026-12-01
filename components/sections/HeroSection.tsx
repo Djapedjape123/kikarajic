@@ -78,7 +78,7 @@ export default function HeroSection() {
                  width/height = proporcija slike (800×1000), stvarnu veličinu i dalje određuju klase.
                  Animacija namerno ostaje u framer-motion-u: u čistom CSS-u Chrome ne broji logo kao LCP
                  (animacija od opacity 0 ide na grafičkom čipu), a i izranjanje mora da prati loader koji gasi JS. */}
-            <div className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none px-4">
+            <div className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none px-4 [@media(max-height:640px)]:pb-24">
                 <motion.img
                     src={optimizeCloudinaryUrl("https://res.cloudinary.com/duomot4hp/image/upload/v1788957115/Kika_Rajic_logo-05_byi0jx.png", 800)}
                     alt="Kika Rajić Logo"

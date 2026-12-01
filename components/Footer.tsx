@@ -71,35 +71,35 @@ export default function Footer() {
                     </div>
 
                     {/* 2. KOLONA: Brzi linkovi / Istražite (Zauzima 2 kolone) */}
-                    <div className="lg:col-span-2 flex flex-col space-y-4">
+                    <div className="lg:col-span-2 flex flex-col">
                         <h4 className="text-white font-serif text-lg tracking-wide mb-2">
                             {activeLang === "SR" ? "Istražite" : "Explore"}
                         </h4>
-                        <Link href={lp("/o-meni")} className="text-stone-400 hover:text-white transition-colors text-sm font-light">
+                        <Link href={lp("/o-meni")} className="text-stone-400 hover:text-white transition-colors text-sm font-light py-2">
                             {t.nav.about}
                         </Link>
-                        <Link href={lp("/galerija")} prefetch={prefetchFor("/galerija")} className="text-stone-400 hover:text-white transition-colors text-sm font-light">
+                        <Link href={lp("/galerija")} prefetch={prefetchFor("/galerija")} className="text-stone-400 hover:text-white transition-colors text-sm font-light py-2">
                             {t.nav.gallery}
                         </Link>
-                        <Link href={lp("/studio")} prefetch={prefetchFor("/studio")} className="text-stone-400 hover:text-white transition-colors text-sm font-light">
+                        <Link href={lp("/studio")} prefetch={prefetchFor("/studio")} className="text-stone-400 hover:text-white transition-colors text-sm font-light py-2">
                             {t.nav.studio}
                         </Link>
                         {/* Dinamički linkovi usluga iz prevoda */}
                         {/* stranice koje još ne postoje nemaju prefetch - spisak je u lib/routes.ts */}
                         {serviceLinks.map((link, idx) => (
-                            <Link key={idx} href={lp(link.href)} prefetch={prefetchFor(link.href)} className="text-stone-400 hover:text-white transition-colors text-sm font-light">
+                            <Link key={idx} href={lp(link.href)} prefetch={prefetchFor(link.href)} className="text-stone-400 hover:text-white transition-colors text-sm font-light py-2">
                                 {link.name}
                             </Link>
                         ))}
                     </div>
 
                     {/* 3. KOLONA: Edukacije (Zauzima 3 kolone) */}
-                    <div className="lg:col-span-3 flex flex-col space-y-4">
+                    <div className="lg:col-span-3 flex flex-col">
                         <h4 className="text-white font-serif text-lg tracking-wide mb-2">
                             {activeLang === "SR" ? "Edukacije" : "Educations"}
                         </h4>
                         {eduLinks.map((link, idx) => (
-                            <Link key={idx} href={lp(link.href)} className="text-stone-400 hover:text-white transition-colors text-sm font-light">
+                            <Link key={idx} href={lp(link.href)} className="text-stone-400 hover:text-white transition-colors text-sm font-light py-2">
                                 {link.name}
                             </Link>
                         ))}

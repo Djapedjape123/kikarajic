@@ -199,7 +199,7 @@ export default function Reviews() {
 
                 <button
                   onClick={() => setSelectedReview(review)}
-                  className="text-xs font-semibold text-[#bc1888] hover:underline uppercase tracking-wider"
+                  className="text-xs font-semibold text-[#bc1888] hover:underline uppercase tracking-wider py-2.5 -my-2.5"
                 >
                   {activeLang === "SR" ? "Pročitaj sve" : "Read more"}
                 </button>
@@ -227,7 +227,7 @@ export default function Reviews() {
               exit={{ scale: 0.9, opacity: 0, y: 20 }}
               transition={{ type: "spring", damping: 25, stiffness: 300 }}
               onClick={(e) => e.stopPropagation()} 
-              className="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-10 shadow-2xl relative border border-stone-100"
+              className="bg-white rounded-3xl max-w-2xl w-full max-h-[85svh] overflow-y-auto p-6 sm:p-10 shadow-2xl relative border border-stone-100"
             >
               <button
                 onClick={() => setSelectedReview(null)}

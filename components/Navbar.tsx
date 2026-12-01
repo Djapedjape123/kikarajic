@@ -157,10 +157,10 @@ export default function Navbar() {
 
       {/* MOBILNI MENI */}
       <div
-        className={`md:hidden fixed top-20 left-0 w-full h-screen bg-[#FAF7F2]/95 backdrop-blur-xl text-[#800020] shadow-2xl transition-all duration-500 ease-in-out origin-top ${isMobileMenuOpen ? "scale-y-100 opacity-100 visible" : "scale-y-0 opacity-0 invisible"
+        className={`md:hidden fixed top-20 left-0 w-full h-[calc(100dvh-5rem)] bg-[#FAF7F2]/95 backdrop-blur-xl text-[#800020] shadow-2xl transition-all duration-500 ease-in-out origin-top ${isMobileMenuOpen ? "scale-y-100 opacity-100 visible" : "scale-y-0 opacity-0 invisible"
           }`}
       >
-        <div className="flex flex-col px-6 pt-6 pb-20 space-y-3 h-full overflow-y-auto">
+        <div className="flex flex-col px-6 pt-6 pb-8 space-y-3 h-full overflow-y-auto overscroll-contain">
 
           <div className={`transition-all duration-500 delay-100 transform ${isMobileMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}>
             <Link href={lp("/o-meni")} className="flex items-center gap-3 text-lg font-medium px-4 py-3 hover:bg-[#E8DDD1]/40 hover:text-[#800020] rounded-xl transition-all" onClick={() => setIsMobileMenuOpen(false)}>

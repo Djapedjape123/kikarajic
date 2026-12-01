@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { motion } from "framer-motion";
 import { ExternalLink, Info, PlayCircle } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
@@ -9,6 +9,12 @@ import { drivePreviewUrl, driveViewUrl, type Course } from "@/lib/courses";
 export default function CoursePlayer({ course }: { course: Course }) {
   const { activeLang } = useLanguage();
   const [activeIdx, setActiveIdx] = useState(0);
+  // Instagram/Facebook ugrađeni pregledač ne deli Google prijavu sa iframe-om, pa video tu ne radi
+  const inAppBrowser = useSyncExternalStore(
+    () => () => {},
+    () => /Instagram|FBAN|FBAV/i.test(navigator.userAgent),
+    () => false,
+  );
 
   const lesson = course.lessons[activeIdx];
   const hasMultipleLessons = course.lessons.length > 1;
@@ -33,6 +39,17 @@ export default function CoursePlayer({ course }: { course: Course }) {
             <p className="text-stone-400 font-light mt-3">{lesson.title[activeLang]}</p>
           )}
         </motion.div>
+
+        {inAppBrowser && (
+          <div role="alert" className="max-w-2xl mx-auto mb-6 bg-[#800020]/20 border border-[#800020]/50 rounded-xl p-4 flex items-start gap-3">
+            <Info size={18} className="text-[#bc1888] shrink-0 mt-0.5" />
+            <p className="text-sm text-stone-200 leading-relaxed">
+              {activeLang === "SR"
+                ? "Otvorili ste sajt iz Instagrama, a tu se video često ne učitava. Dodirnite ⋯ (gore desno) pa „Otvori u pregledaču“ i gledajte u Safariju."
+                : "You opened this site from Instagram, where the video often won’t load. Tap ⋯ (top right), then “Open in browser”, and watch in Safari."}
+            </p>
+          </div>
+        )}
 
         <div className={hasMultipleLessons ? "grid lg:grid-cols-[1fr_280px] gap-8" : ""}>
 

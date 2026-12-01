@@ -65,7 +65,7 @@ export default function WorkshopModal({ isOpen, onClose, workshopName, workshopD
               animate={isDesktop ? { x: 0, opacity: 1 } : { opacity: 1, scale: 1, y: 0 }}
               exit={isDesktop ? { x: "100%", opacity: 0 } : { opacity: 0, scale: 0.95, y: 20 }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="pointer-events-auto w-full max-w-[420px] sm:max-w-none sm:w-[500px] max-h-[90vh] sm:max-h-none sm:h-full bg-stone-950/95 backdrop-blur-2xl border border-white/10 sm:border-y-0 sm:border-r-0 shadow-2xl flex flex-col rounded-[2rem] sm:rounded-none relative overflow-hidden"
+              className="pointer-events-auto w-full max-w-[420px] sm:max-w-none sm:w-[500px] max-h-[90svh] sm:max-h-none sm:h-full bg-stone-950/95 backdrop-blur-2xl border border-white/10 sm:border-y-0 sm:border-r-0 shadow-2xl flex flex-col rounded-[2rem] sm:rounded-none relative overflow-hidden"
             >
               {/* Close dugme */}
               <div className="flex justify-end p-5 sm:p-6 relative z-50 shrink-0">

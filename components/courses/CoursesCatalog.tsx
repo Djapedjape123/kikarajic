@@ -165,7 +165,7 @@ export default function CoursesCatalog() {
               initial={{ opacity: 0, y: 50, scale: 0.95 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.95 }}
-              className="relative w-full max-w-2xl bg-stone-900 border border-white/10 rounded-[2rem] shadow-2xl overflow-hidden max-h-[90vh] flex flex-col"
+              className="relative w-full max-w-2xl bg-stone-900 border border-white/10 rounded-[2rem] shadow-2xl overflow-hidden max-h-[90svh] flex flex-col"
             >
               {/* Dugme za zatvaranje */}
               <button 
@@ -230,7 +230,7 @@ export default function CoursesCatalog() {
               initial={{ opacity: 0, y: 50, scale: 0.95 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.95 }}
-              className="relative w-full max-w-xl bg-stone-900 border border-white/10 rounded-[2rem] shadow-2xl overflow-hidden max-h-[95vh] flex flex-col"
+              className="relative w-full max-w-xl bg-stone-900 border border-white/10 rounded-[2rem] shadow-2xl overflow-hidden max-h-[92svh] flex flex-col"
             >
               <button 
                 onClick={() => setSignupModalCourse(null)}
