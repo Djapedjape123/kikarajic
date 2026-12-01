@@ -2,8 +2,13 @@ import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import AboutPageClient from "@/components/about/AboutPageClient";
+import { optimizeCloudinaryUrl } from "@/lib/cloudinary";
 import { luxurious } from "@/lib/fonts";
 import { translations } from "@/lib/translations";
+
+// Providni PNG (bez crne pozadine), Wezoree priznanje
+const WEZOREE_BADGE =
+    "https://res.cloudinary.com/duomot4hp/image/upload/v1796158099/WhatsApp_Image_2026-12-01_at_19.18.37_mq3dzx.png";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/o-meni">): Promise<Metadata> {
     const { lang } = await params;
@@ -24,9 +29,21 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/o-meni">)
                 {t.about.badge}
             </span>
 
-            <h1 data-about-reveal className="text-4xl sm:text-5xl md:text-6xl font-serif text-stone-800 mb-8 leading-tight">
-                {t.about.title} <span className={`${luxurious.className} text-5xl sm:text-6xl md:text-7xl text-[#bc1888] inline-block`}>Kika Rajić</span>
-            </h1>
+            {/* Telefon: značka ispod imena; od sm naviše pored imena (ime se po potrebi prelomi u dva reda) */}
+            <div className="mb-8 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
+                <h1 data-about-reveal className="text-4xl sm:text-5xl md:text-6xl font-serif text-stone-800 leading-tight">
+                    {t.about.title} <span className={`${luxurious.className} text-5xl sm:text-6xl md:text-7xl text-[#bc1888] inline-block`}>Kika Rajić</span>
+                </h1>
+                {/* eslint-disable-next-line @next/next/no-img-element -- slike optimizuje Cloudinary, isto kao na ostatku sajta */}
+                <img
+                    data-about-reveal
+                    src={optimizeCloudinaryUrl(WEZOREE_BADGE, 320)}
+                    alt="Wezoree Featured Wedding 2026"
+                    width={160}
+                    height={160}
+                    className="h-28 w-28 shrink-0 drop-shadow-lg sm:h-36 sm:w-36 lg:h-40 lg:w-40"
+                />
+            </div>
 
             <div className="space-y-5 text-stone-700 text-base sm:text-lg leading-relaxed font-light">
                 <p data-about-reveal>{t.about.p1}</p>
