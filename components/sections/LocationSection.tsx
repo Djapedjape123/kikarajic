@@ -26,7 +26,7 @@ export default function LocationSection() {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <span className="text-[#bc1888] font-bold uppercase tracking-[0.2em] text-sm mb-4 block">
+            <span className="text-[#800020] font-bold uppercase tracking-[0.2em] text-sm mb-4 block">
               {t.location.badge}
             </span>
             <h2 className="text-4xl md:text-5xl font-serif text-stone-800 mb-6 drop-shadow-sm">
@@ -40,8 +40,8 @@ export default function LocationSection() {
             <div className="space-y-4">
               
               {/* Adresa */}
-              <div className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#bc1888]/40 transition-all group shadow-sm hover:shadow-md">
-                <div className="bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
+              <div className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#800020]/40 transition-all group shadow-sm hover:shadow-md">
+                <div className="bg-gradient-to-tr from-[#800020] to-[#6b1d5c] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
                   <FaMapMarkerAlt size={20} />
                 </div>
                 <div>
@@ -52,8 +52,8 @@ export default function LocationSection() {
               </div>
 
               {/* Email */}
-              <a href="mailto:rajickristina.ns@gmail.com" className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#bc1888]/40 transition-all group shadow-sm hover:shadow-md cursor-pointer">
-                <div className="bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
+              <a href="mailto:rajickristina.ns@gmail.com" className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#800020]/40 transition-all group shadow-sm hover:shadow-md cursor-pointer">
+                <div className="bg-gradient-to-tr from-[#800020] to-[#6b1d5c] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
                   <FaEnvelope size={20} />
                 </div>
                 <div>
@@ -63,8 +63,8 @@ export default function LocationSection() {
               </a>
 
               {/* Telefon */}
-              <a href="tel:0601944713" className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#bc1888]/40 transition-all group shadow-sm hover:shadow-md cursor-pointer">
-                <div className="bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
+              <a href="tel:0601944713" className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#800020]/40 transition-all group shadow-sm hover:shadow-md cursor-pointer">
+                <div className="bg-gradient-to-tr from-[#800020] to-[#6b1d5c] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
                   <FaPhoneAlt size={20} />
                 </div>
                 <div>
@@ -78,8 +78,8 @@ export default function LocationSection() {
               // RADNO VREME (ZAKOMENTARISANO)
               // Otkomentariši ovaj blok kada budete želeli da ga prikažete
               // ----------------------------------------------------
-              <div className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#bc1888]/40 transition-all group shadow-sm hover:shadow-md">
-                <div className="bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
+              <div className="flex items-start gap-4 p-5 rounded-2xl bg-white/60 border border-stone-200 hover:border-[#800020]/40 transition-all group shadow-sm hover:shadow-md">
+                <div className="bg-gradient-to-tr from-[#800020] to-[#6b1d5c] p-3 rounded-full text-white shadow-sm transform group-hover:scale-110 transition-transform">
                   <FaClock size={20} />
                 </div>
                 <div>
@@ -99,7 +99,7 @@ export default function LocationSection() {
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="mt-10 inline-flex items-center gap-3 bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white px-8 py-4 rounded-full font-bold shadow-xl hover:shadow-[#bc1888]/30 transition-all"
+              className="mt-10 inline-flex items-center gap-3 bg-gradient-to-tr from-[#800020] to-[#6b1d5c] text-white px-8 py-4 rounded-full font-bold shadow-xl hover:shadow-[#800020]/40 transition-all"
             >
               <FaDirections className="text-xl" /> {t.location.nav_button}
             </motion.a>
@@ -133,7 +133,7 @@ export default function LocationSection() {
             {/* Pin Kartica preko mape */}
             <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-md p-4 rounded-xl shadow-lg border border-stone-100 hidden sm:block pointer-events-none">
               <p className="text-stone-800 font-bold text-sm flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#bc1888] animate-pulse"></span>
+                <span className="w-2 h-2 rounded-full bg-[#800020] animate-pulse"></span>
                 {t.location.pin_title}
               </p>
               <p className="text-xs text-stone-500 mt-1 pl-4">{t.location.pin_sub}</p>
