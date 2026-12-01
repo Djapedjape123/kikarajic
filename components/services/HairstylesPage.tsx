@@ -119,7 +119,7 @@ function Collage({
             </span>
             <span
               aria-hidden="true"
-              className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-md transition-colors group-hover:bg-[#bc1888]"
+              className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-md transition-colors group-hover:bg-[#800020]"
             >
               <Maximize2 size={14} />
             </span>
@@ -137,7 +137,7 @@ function PointList({ points }: { points: string[] }) {
       {points.map((point, i) => (
         <li key={i} className="flex gap-3 font-light leading-relaxed text-stone-600">
           {/* mt-2.5: tačkica u visini prvog reda */}
-          <span aria-hidden="true" className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gradient-to-tr from-[#f09433] to-[#bc1888]" />
+          <span aria-hidden="true" className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gradient-to-tr from-[#800020] to-[#6b1d5c]" />
           <span>{point}</span>
         </li>
       ))}
@@ -174,7 +174,7 @@ function Info({ c }: { c: HairstylesContent }) {
                 transition={{ duration: 0.6, delay: (i % 2) * 0.12 }}
                 className="rounded-3xl border border-stone-200/70 bg-[#FAF7F2] p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
               >
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-tr from-[#f09433]/20 to-[#bc1888]/20 text-[#bc1888]">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-tr from-[#800020]/20 to-[#6b1d5c]/20 text-[#800020]">
                   <Icon size={22} aria-hidden="true" />
                 </div>
                 <h3 className="mb-4 font-serif text-xl text-stone-800 sm:text-2xl">{item.title}</h3>
@@ -236,7 +236,7 @@ function Rules({ c }: { c: HairstylesContent }) {
               >
                 <span
                   aria-hidden="true"
-                  className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#bc1888]/10 text-[#bc1888]"
+                  className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#800020]/10 text-[#800020]"
                 >
                   <Icon size={20} />
                 </span>
@@ -264,7 +264,7 @@ function Summary({ summary }: { summary: HairstylesContent["rules"]["summary"] }
         transition={{ duration: 0.8, ease: "easeOut" }}
         className="relative overflow-hidden rounded-3xl bg-stone-900 p-7 shadow-2xl sm:p-10"
       >
-        <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#bc1888]/25 blur-3xl" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#800020]/25 blur-3xl" />
         <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-[#C28B5A]/25 blur-3xl" />
 
         <h3 className="relative mb-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.25em] text-[#D4A373] sm:text-sm">

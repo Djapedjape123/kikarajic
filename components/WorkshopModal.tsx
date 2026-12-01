@@ -83,7 +83,7 @@ export default function WorkshopModal({ isOpen, onClose, workshopName, workshopD
                 
                 {/* Header (Naslov i ikonica) */}
                 <div className="mb-8">
-                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#bc1888]/20 text-[#bc1888] mb-4">
+                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#800020]/20 text-[#800020] mb-4">
                     <Ticket size={24} />
                   </div>
                   <h3 className="text-3xl sm:text-4xl font-serif text-white leading-tight mb-4">
@@ -93,11 +93,11 @@ export default function WorkshopModal({ isOpen, onClose, workshopName, workshopD
                   {/* Informacije o vremenu i lokaciji */}
                   <div className="flex flex-col gap-2 text-stone-400 text-sm">
                     <div className="flex items-center gap-2">
-                      <Calendar size={16} className="text-[#f09433]" />
+                      <Calendar size={16} className="text-[#800020]" />
                       <span>{workshopDate}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <MapPin size={16} className="text-[#f09433]" />
+                      <MapPin size={16} className="text-[#800020]" />
                       <span>Novi Sad, Srbija (Tačna lokacija po prijavi)</span>
                     </div>
                   </div>
@@ -107,7 +107,7 @@ export default function WorkshopModal({ isOpen, onClose, workshopName, workshopD
                 <div className="space-y-6 mb-10">
                   <div className="p-5 rounded-2xl bg-white/5 border border-white/10">
                     <h4 className="flex items-center gap-2 text-white font-medium mb-3">
-                      <Sparkles size={16} className="text-[#bc1888]" />
+                      <Sparkles size={16} className="text-[#800020]" />
                       {activeLang === "SR" ? "Šta vas očekuje?" : "What to expect?"}
                     </h4>
                     <p className="text-stone-400 font-light text-sm leading-relaxed">
@@ -129,7 +129,7 @@ export default function WorkshopModal({ isOpen, onClose, workshopName, workshopD
                       activeLang === "SR" ? "Osveženje i poklon iznenađenja" : "Refreshments & surprise gift",
                     ].map((item, i) => (
                       <div key={i} className="flex items-start gap-3 text-stone-300 text-sm font-light">
-                        <CheckCircle2 size={16} className="text-[#bc1888] shrink-0 mt-0.5" />
+                        <CheckCircle2 size={16} className="text-[#800020] shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </div>
                     ))}
@@ -145,7 +145,7 @@ export default function WorkshopModal({ isOpen, onClose, workshopName, workshopD
                     href="https://ig.me/m/kikarajic"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-white text-base font-medium shadow-[0_0_20px_rgba(188,24,136,0.3)] bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] transition-all hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(188,24,136,0.5)]"
+                    className="w-full flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-white text-base font-medium shadow-[0_0_20px_rgba(128,0,32,0.3)] bg-gradient-to-tr from-[#800020] to-[#6b1d5c] transition-all hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(128,0,32,0.5)]"
                   >
                     <FaInstagram size={20} />
                     {activeLang === "SR" ? "Prijavi se putem Instagrama" : "Apply via Instagram"}

@@ -188,7 +188,7 @@ export default function Reviews() {
 
               <div className="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] flex items-center justify-center text-white font-serif text-sm shadow-sm">
+                  <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#800020] to-[#6b1d5c] flex items-center justify-center text-white font-serif text-sm shadow-sm">
                     {review.name.charAt(0)}
                   </div>
                   <div>
@@ -248,7 +248,7 @@ export default function Reviews() {
               </div>
 
               <div className="pt-6 border-t border-stone-100 flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] flex items-center justify-center text-white font-serif text-lg shadow-md">
+                <div className="w-12 h-12 rounded-full bg-gradient-to-tr from-[#800020] to-[#6b1d5c] flex items-center justify-center text-white font-serif text-lg shadow-md">
                   {selectedReview.name.charAt(0)}
                 </div>
                 <div>

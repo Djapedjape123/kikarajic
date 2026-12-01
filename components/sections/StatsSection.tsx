@@ -75,8 +75,8 @@ export default function StatsSection() {
         <section id="statistike" className="py-18 bg-[#FAF7F2] relative overflow-hidden">
 
             {/* Dekorativni pozadinski element za sekciju */}
-            <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl from-[#f09433]/10 to-[#bc1888]/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-            <div className="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-[#bc1888]/10 to-transparent rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
+            <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl from-[#800020]/10 to-[#6b1d5c]/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
+            <div className="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-[#800020]/10 to-transparent rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
 
             <div className="max-w-7xl mx-auto px-4 relative z-10" ref={ref}>
 
@@ -88,9 +88,9 @@ export default function StatsSection() {
                         transition={{ duration: 0.8, ease: "easeOut" }}
                         className="inline-flex items-center gap-4 text-sm font-semibold text-[#bc1888] uppercase tracking-[0.25em]"
                     >
-                        <span className="w-12 h-[1px] bg-gradient-to-r from-transparent to-[#bc1888]" />
+                        <span className="w-12 h-[1px] bg-gradient-to-r from-transparent to-[#800020]" />
                         {t.stats.badge}
-                        <span className="w-12 h-[1px] bg-gradient-to-l from-transparent to-[#bc1888]" />
+                        <span className="w-12 h-[1px] bg-gradient-to-l from-transparent to-[#800020]" />
                     </motion.span>
                 </div>
 
@@ -113,7 +113,7 @@ export default function StatsSection() {
                             >
                                 {/* Apstraktna rotirajuća pozadina (Krem/Roze) - CSS animacija, app/globals.css */}
                                 <div
-                                    className="animate-stats-blob absolute top-2 w-20 h-20 bg-gradient-to-tr from-[#E8DDD1] to-[#bc1888]/10 rounded-full blur-xl opacity-60 -z-10"
+                                    className="animate-stats-blob absolute top-2 w-20 h-20 bg-gradient-to-tr from-[#E8DDD1] to-[#800020]/10 rounded-full blur-xl opacity-60 -z-10"
                                 />
 
                                 {/* Broj i Suffix */}
@@ -134,7 +134,7 @@ export default function StatsSection() {
                                 {/* Kratka ukrasna linija na hover (framer motion) */}
                                 <motion.div
                                     whileHover={{ width: 40 }}
-                                    className="w-4 h-[2px] bg-gradient-to-r from-[#f09433] to-[#bc1888] mt-4 rounded-full transition-all duration-300"
+                                    className="w-4 h-[2px] bg-gradient-to-r from-[#800020] to-[#6b1d5c] mt-4 rounded-full transition-all duration-300"
                                 />
 
                             </motion.div>

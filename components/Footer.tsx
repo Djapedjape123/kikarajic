@@ -26,7 +26,7 @@ export default function Footer() {
         <footer className="bg-stone-900 text-stone-300 relative overflow-hidden pt-20 pb-12 border-t border-stone-800">
 
             {/* Dekorativni svetlosni preliv u pozadini footera */}
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-48 bg-gradient-to-tr from-[#f09433]/10 via-[#dc2743]/10 to-[#bc1888]/10 blur-3xl pointer-events-none" />
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-48 bg-gradient-to-tr from-[#800020]/10 to-[#6b1d5c]/10 blur-3xl pointer-events-none" />
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
 
@@ -53,7 +53,7 @@ export default function Footer() {
                                 href="https://www.instagram.com/kikarajic/"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center text-white hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] transition-all hover:scale-110 shadow-md"
+                                className="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center text-white hover:bg-gradient-to-tr hover:from-[#800020] hover:to-[#6b1d5c] transition-all hover:scale-110 shadow-md"
                                 aria-label="Instagram"
                             >
                                 <FaInstagram size={18} />
@@ -112,12 +112,12 @@ export default function Footer() {
                         </h4>
 
                         <div className="flex items-start gap-3 text-stone-400 text-sm font-light">
-                            <FaMapMarkerAlt className="text-[#bc1888] mt-1 shrink-0" size={16} />
+                            <FaMapMarkerAlt className="text-[#800020] mt-1 shrink-0" size={16} />
                             <span>Novi Sad, Srbija</span>
                         </div>
 
                         <div className="flex items-center gap-3 text-stone-400 text-sm font-light">
-                            <FaEnvelope className="text-[#bc1888] shrink-0" size={16} />
+                            <FaEnvelope className="text-[#800020] shrink-0" size={16} />
                             <a href="mailto:rajickristina.ns@gmail.com" className="hover:text-white transition-colors">
                                 rajickristina.ns@gmail.com
                             </a>

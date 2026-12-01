@@ -41,7 +41,7 @@ export default function FAQ() {
               href="https://ig.me/m/kikarajic"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-4 rounded-full text-white font-medium shadow-xl bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] transition-transform hover:scale-105 hover:shadow-[#bc1888]/30 group"
+              className="inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-4 rounded-full text-white font-medium shadow-xl bg-gradient-to-tr from-[#800020] to-[#6b1d5c] transition-transform hover:scale-105 hover:shadow-[#800020]/30 group"
             >
               <FaInstagram size={20} className="group-hover:rotate-12 transition-transform" />
               {activeLang === "SR" ? "Pišite nam na Instagramu" : "Message us on Instagram"}
@@ -56,7 +56,7 @@ export default function FAQ() {
               return (
                 <div 
                   key={faq.id} 
-                  className={`border border-stone-200 rounded-3xl overflow-hidden transition-all duration-300 ${isOpen ? 'bg-stone-50/50 shadow-md border-[#bc1888]/30' : 'bg-white hover:border-stone-300'}`}
+                  className={`border border-stone-200 rounded-3xl overflow-hidden transition-all duration-300 ${isOpen ? 'bg-stone-50/50 shadow-md border-[#800020]/30' : 'bg-white hover:border-stone-300'}`}
                 >
                   <button
                     onClick={() => toggleFAQ(index)}
@@ -71,7 +71,7 @@ export default function FAQ() {
                     <motion.div
                       animate={{ rotate: isOpen ? 180 : 0 }}
                       transition={{ duration: 0.3 }}
-                      className={`shrink-0 w-10 h-10 rounded-full flex items-center justify-center transition-colors ${isOpen ? 'bg-[#bc1888] text-white' : 'bg-stone-100 text-stone-500'}`}
+                      className={`shrink-0 w-10 h-10 rounded-full flex items-center justify-center transition-colors ${isOpen ? 'bg-[#800020] text-white' : 'bg-stone-100 text-stone-500'}`}
                     >
                       {isOpen ? <FaMinus size={14} /> : <FaPlus size={14} />}
                     </motion.div>

@@ -28,7 +28,7 @@ export default function ApproveCourseButton({ token }: { token: string }) {
         <button
           type="submit"
           disabled={pending}
-          className="w-full flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-tr from-[#f09433] to-[#bc1888] text-white font-medium text-lg hover:shadow-[0_0_20px_rgba(188,24,136,0.4)] transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+          className="w-full flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-tr from-[#800020] to-[#6b1d5c] text-white font-medium text-lg hover:shadow-[0_0_20px_rgba(128,0,32,0.4)] transition-all disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {pending ? (
             <>

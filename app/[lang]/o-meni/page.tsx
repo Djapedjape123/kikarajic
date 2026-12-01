@@ -35,7 +35,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/o-meni">)
                 <p data-about-reveal>{t.about.p4}</p>
             </div>
 
-            <div data-about-reveal className="mt-8 p-6 rounded-2xl bg-white/70 border-l-4 border-[#bc1888] shadow-sm backdrop-blur-sm">
+            <div data-about-reveal className="mt-8 p-6 rounded-2xl bg-white/70 border-l-4 border-[#800020] shadow-sm backdrop-blur-sm">
                 <p className="italic text-stone-800 font-serif text-xl">
                     &ldquo;{t.about.quote}&rdquo;
                 </p>
@@ -44,7 +44,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/o-meni">)
             <Link
                 data-about-reveal
                 href={`/${lang}/edukacije/skola-sminkanja`}
-                className="mt-7 self-start rounded-full bg-[#bc1888] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[#bc1888]/20 transition-transform hover:-translate-y-1 hover:bg-[#a91579]"
+                className="mt-7 self-start rounded-full bg-[#800020] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[#800020]/20 transition-transform hover:-translate-y-1 hover:bg-[#6b0019]"
             >
                 {t.nav.educations}
             </Link>

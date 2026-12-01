@@ -54,7 +54,7 @@ function detailsTable(rows: [label: string, value: string][]) {
   return `<table style="width:100%;border-collapse:collapse;margin-bottom:24px;">${body}</table>`;
 }
 
-function button(href: string, label: string, background = "#bc1888") {
+function button(href: string, label: string, background = "#800020") {
   return `<a href="${escapeHtml(href)}" style="display:inline-block;margin:4px 8px 4px 0;padding:14px 24px;border-radius:12px;background:${background};color:#ffffff;text-decoration:none;font-size:15px;">${escapeHtml(label)}</a>`;
 }
 

@@ -170,7 +170,7 @@ export default async function SkolaSminkanjaPage({ params }: PageProps<"/[lang]/
             href="https://ig.me/m/kikarajic"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full text-white font-medium shadow-2xl bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] transition-all hover:scale-105 hover:shadow-[#bc1888]/40"
+            className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full text-white font-medium shadow-2xl bg-gradient-to-tr from-[#800020] to-[#6b1d5c] transition-all hover:scale-105 hover:shadow-[#800020]/40"
           >
             <FaInstagram size={20} />
             {content.cta}
@@ -204,14 +204,14 @@ export default async function SkolaSminkanjaPage({ params }: PageProps<"/[lang]/
             viewport={{ once: true }}
             className="bg-white rounded-3xl p-8 sm:p-10 shadow-lg border border-stone-100"
           >
-            <div className="w-14 h-14 rounded-full bg-gradient-to-tr from-[#f09433]/20 to-[#bc1888]/20 flex items-center justify-center text-[#bc1888] mb-6">
+            <div className="w-14 h-14 rounded-full bg-gradient-to-tr from-[#800020]/20 to-[#6b1d5c]/20 flex items-center justify-center text-[#800020] mb-6">
               <FaBrush size={24} />
             </div>
             <h3 className="text-2xl font-serif text-stone-800 mb-6">{content.techniques}</h3>
             <ul className="space-y-4">
               {content.techniquesList.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-3 text-stone-600 font-light text-base sm:text-lg">
-                  <span className="text-[#bc1888] mt-1 shrink-0"><FaCheck size={14} /></span>
+                  <span className="text-[#800020] mt-1 shrink-0"><FaCheck size={14} /></span>
                   {item}
                 </li>
               ))}
@@ -225,14 +225,14 @@ export default async function SkolaSminkanjaPage({ params }: PageProps<"/[lang]/
             viewport={{ once: true }}
             className="bg-white rounded-3xl p-8 sm:p-10 shadow-lg border border-stone-100"
           >
-            <div className="w-14 h-14 rounded-full bg-gradient-to-tr from-[#f09433]/20 to-[#bc1888]/20 flex items-center justify-center text-[#bc1888] mb-6">
+            <div className="w-14 h-14 rounded-full bg-gradient-to-tr from-[#800020]/20 to-[#6b1d5c]/20 flex items-center justify-center text-[#800020] mb-6">
               <FaUsers size={24} />
             </div>
             <h3 className="text-2xl font-serif text-stone-800 mb-6">{content.business}</h3>
             <ul className="space-y-4">
               {content.businessList.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-3 text-stone-600 font-light text-base sm:text-lg">
-                  <span className="text-[#bc1888] mt-1 shrink-0"><FaCheck size={14} /></span>
+                  <span className="text-[#800020] mt-1 shrink-0"><FaCheck size={14} /></span>
                   {item}
                 </li>
               ))}
@@ -257,7 +257,7 @@ export default async function SkolaSminkanjaPage({ params }: PageProps<"/[lang]/
                 transition={{ delay: idx * 0.1 }}
                 className="text-center"
               >
-                <div className="w-12 h-12 mx-auto rounded-full bg-stone-100 text-stone-600 flex items-center justify-center mb-4 transition-transform hover:scale-110 hover:text-[#bc1888]">
+                <div className="w-12 h-12 mx-auto rounded-full bg-stone-100 text-stone-600 flex items-center justify-center mb-4 transition-transform hover:scale-110 hover:text-[#800020]">
                   {item.icon}
                 </div>
                 <h4 className="text-lg font-medium text-stone-800 mb-2">{item.title}</h4>
@@ -292,7 +292,7 @@ export default async function SkolaSminkanjaPage({ params }: PageProps<"/[lang]/
       <section className="py-24 px-4 sm:px-6 relative overflow-hidden">
         {/* Pozadina sa prelivom za poslednji deo */}
         <div className="absolute inset-0 bg-stone-900" />
-        <div className="absolute inset-0 bg-gradient-to-tr from-[#f09433]/20 via-[#dc2743]/20 to-[#bc1888]/20 blur-3xl" />
+        <div className="absolute inset-0 bg-gradient-to-tr from-[#800020]/20 to-[#6b1d5c]/20 blur-3xl" />
 
         <div className="relative z-10 max-w-3xl mx-auto text-center">
           <h2 className="text-3xl sm:text-5xl font-serif text-white mb-6">
@@ -306,7 +306,7 @@ export default async function SkolaSminkanjaPage({ params }: PageProps<"/[lang]/
             href="https://ig.me/m/kikarajic"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-3 px-8 py-5 rounded-full text-white text-lg font-medium shadow-2xl bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] transition-transform hover:scale-105 hover:shadow-[#bc1888]/40"
+            className="inline-flex items-center justify-center gap-3 px-8 py-5 rounded-full text-white text-lg font-medium shadow-2xl bg-gradient-to-tr from-[#800020] to-[#6b1d5c] transition-transform hover:scale-105 hover:shadow-[#800020]/40"
           >
             <FaInstagram size={24} />
             {content.finalCtaBtn}

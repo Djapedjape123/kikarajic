@@ -39,7 +39,7 @@ export default function ServiceGallery({ images }: { images: LightboxImage[] }) 
             />
             <span
               aria-hidden="true"
-              className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur-md transition-colors group-hover:bg-[#bc1888]"
+              className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur-md transition-colors group-hover:bg-[#800020]"
             >
               <Maximize2 size={16} />
             </span>

@@ -12,7 +12,7 @@ import { luxurious } from "@/lib/fonts";
 import { introRemaining } from "@/lib/intro";
 
 export const INSTAGRAM_BUTTON =
-  "inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] px-8 py-4 font-medium text-white shadow-2xl transition-all hover:scale-105 hover:shadow-[#bc1888]/40";
+  "inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-tr from-[#800020] to-[#6b1d5c] px-8 py-4 font-medium text-white shadow-2xl transition-all hover:scale-105 hover:shadow-[#800020]/40";
 
 export function SectionHeading({ badge, title, align = "left" }: { badge: string; title: string; align?: "left" | "center" }) {
   return (
@@ -90,7 +90,7 @@ export function ServiceHero({
   return (
     <section className="relative overflow-hidden rounded-b-[2.5rem] bg-stone-900 pb-16 pt-28 md:rounded-b-[4rem] md:pb-24 md:pt-36">
       <div aria-hidden="true" className="pointer-events-none absolute -left-32 top-10 h-[420px] w-[420px] rounded-full bg-[#C28B5A]/15 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 right-0 h-[480px] w-[480px] rounded-full bg-[#bc1888]/10 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 right-0 h-[480px] w-[480px] rounded-full bg-[#800020]/10 blur-3xl" />
 
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-14 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-12">
         <div className="lg:col-span-7">
@@ -139,7 +139,7 @@ export function ServiceHero({
               a korisnicima koji su isključili animacije ostaje miran (opacity 0.4) */}
           <div
             aria-hidden="true"
-            className="animate-service-glow motion-reduce:animate-none motion-reduce:opacity-40 absolute -inset-5 rounded-[3rem] bg-gradient-to-tr from-[#C28B5A] to-[#bc1888] blur-3xl"
+            className="animate-service-glow motion-reduce:animate-none motion-reduce:opacity-40 absolute -inset-5 rounded-[3rem] bg-gradient-to-tr from-[#C28B5A] to-[#800020] blur-3xl"
           />
           {children}
         </motion.div>
@@ -185,7 +185,7 @@ export function FinalCta({ title, desc, btn, href }: { title: string; desc: stri
   return (
     <section className="relative overflow-hidden px-4 py-24 sm:px-6">
       <div className="absolute inset-0 bg-stone-900" />
-      <div className="absolute inset-0 bg-gradient-to-tr from-[#f09433]/20 via-[#dc2743]/20 to-[#bc1888]/20 blur-3xl" />
+      <div className="absolute inset-0 bg-gradient-to-tr from-[#800020]/20 to-[#6b1d5c]/20 blur-3xl" />
 
       <motion.div
         initial={{ opacity: 0, y: 24 }}

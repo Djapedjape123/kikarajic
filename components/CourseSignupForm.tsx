@@ -170,7 +170,7 @@ export default function CourseSignupForm({ course }: CourseSignupFormProps) {
           value={name}
           onChange={(e) => setName(e.target.value)}
           placeholder={activeLang === "SR" ? "Npr. Ana Jovanović" : "E.g. Jane Doe"}
-          className="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-stone-500 focus:outline-none focus:border-[#bc1888] focus:ring-1 focus:ring-[#bc1888] transition-all"
+          className="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-stone-500 focus:outline-none focus:border-[#800020] focus:ring-1 focus:ring-[#800020] transition-all"
         />
       </div>
 
@@ -185,7 +185,7 @@ export default function CourseSignupForm({ course }: CourseSignupFormProps) {
           value={phone}
           onChange={(e) => setPhone(e.target.value)}
           placeholder={activeLang === "SR" ? "Npr. +381 6..." : "E.g. +381 6..."}
-          className="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-stone-500 focus:outline-none focus:border-[#bc1888] focus:ring-1 focus:ring-[#bc1888] transition-all"
+          className="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-stone-500 focus:outline-none focus:border-[#800020] focus:ring-1 focus:ring-[#800020] transition-all"
         />
       </div>
 
@@ -200,7 +200,7 @@ export default function CourseSignupForm({ course }: CourseSignupFormProps) {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="ana@gmail.com, ana@yahoo.com..."
-          className="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-stone-500 focus:outline-none focus:border-[#bc1888] focus:ring-1 focus:ring-[#bc1888] transition-all"
+          className="w-full bg-black/20 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-stone-500 focus:outline-none focus:border-[#800020] focus:ring-1 focus:ring-[#800020] transition-all"
         />
         <div className="bg-white/5 border border-white/10 p-3 rounded-lg mt-2">
           <p className="text-xs text-stone-400 leading-relaxed">
@@ -267,7 +267,7 @@ export default function CourseSignupForm({ course }: CourseSignupFormProps) {
             : "Instruction: Regardless of how you paid, take a screenshot of the confirmation (bank slip or PayPal success screen) and upload an image or PDF below."}
         </p>
 
-        <label className="w-full flex flex-col items-center justify-center border-2 border-dashed border-white/10 hover:border-[#bc1888]/50 bg-black/10 rounded-xl py-6 cursor-pointer transition-all">
+        <label className="w-full flex flex-col items-center justify-center border-2 border-dashed border-white/10 hover:border-[#800020]/50 bg-black/10 rounded-xl py-6 cursor-pointer transition-all">
           <Upload className="text-stone-400 mb-2" size={24} />
           <span className="text-sm text-stone-300 font-medium">
             {file ? file.name : (activeLang === "SR" ? "Klikni da izabereš sliku ili PDF" : "Click to select image or PDF")}
@@ -290,7 +290,7 @@ export default function CourseSignupForm({ course }: CourseSignupFormProps) {
             type="checkbox"
             checked={terms}
             onChange={(e) => setTerms(e.target.checked)}
-            className="peer appearance-none w-5 h-5 border border-white/20 rounded bg-black/20 checked:bg-[#bc1888] checked:border-[#bc1888] transition-all cursor-pointer"
+            className="peer appearance-none w-5 h-5 border border-white/20 rounded bg-black/20 checked:bg-[#800020] checked:border-[#800020] transition-all cursor-pointer"
           />
           <Check className="absolute text-white opacity-0 peer-checked:opacity-100 w-3 h-3 pointer-events-none" strokeWidth={3} />
         </div>
@@ -305,7 +305,7 @@ export default function CourseSignupForm({ course }: CourseSignupFormProps) {
       <button
         type="submit"
         disabled={isBusy}
-        className="w-full mt-2 flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-tr from-[#f09433] to-[#bc1888] text-white font-medium text-lg hover:shadow-[0_0_20px_rgba(188,24,136,0.4)] transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+        className="w-full mt-2 flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-tr from-[#800020] to-[#6b1d5c] text-white font-medium text-lg hover:shadow-[0_0_20px_rgba(128,0,32,0.4)] transition-all disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {status === "uploading_image" && (
           <>

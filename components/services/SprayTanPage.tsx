@@ -91,7 +91,7 @@ function Facts({ c }: { c: SprayTanContent }) {
                 transition={{ duration: 0.6, delay: (i % 2) * 0.12 }}
                 className="rounded-3xl border border-stone-200/70 bg-[#FAF7F2] p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
               >
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-tr from-[#f09433]/20 to-[#bc1888]/20 text-[#bc1888]">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-tr from-[#800020]/20 to-[#6b1d5c]/20 text-[#800020]">
                   <Icon size={22} aria-hidden="true" />
                 </div>
                 <h3 className="mb-3 font-serif text-xl text-stone-800 sm:text-2xl">{item.question}</h3>
@@ -162,7 +162,7 @@ function Care({ c }: { c: SprayTanContent }) {
               <span
                 aria-hidden="true"
                 className={`mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${
-                  step.avoid ? "bg-rose-50 text-rose-500" : "bg-[#bc1888]/10 text-[#bc1888]"
+                  step.avoid ? "bg-rose-50 text-rose-500" : "bg-[#800020]/10 text-[#800020]"
                 }`}
               >
                 {step.avoid ? <X size={20} /> : <Check size={20} />}

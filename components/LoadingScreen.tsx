@@ -45,12 +45,12 @@ export default function LoadingScreen() {
 
         {/* 1. Spoljni svetlosni gradijent prsten koji se neprekidno rotira */}
         <div
-          className="animate-loader-ring absolute w-[280px] h-[280px] sm:w-[420px] sm:h-[420px] rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] opacity-30 blur-xl"
+          className="animate-loader-ring absolute w-[280px] h-[280px] sm:w-[420px] sm:h-[420px] rounded-full bg-gradient-to-tr from-[#800020] to-[#6b1d5c] opacity-30 blur-xl"
         />
 
         {/* 2. Suptilna tanka kružna linija sa eliptičnim prelivom koja rotira oko logoa */}
         <div
-          className="animate-loader-ring-reverse absolute w-[260px] h-[260px] sm:w-[380px] sm:h-[380px] rounded-full p-[2px] bg-gradient-to-r from-[#f09433] via-transparent to-[#bc1888] opacity-80"
+          className="animate-loader-ring-reverse absolute w-[260px] h-[260px] sm:w-[380px] sm:h-[380px] rounded-full p-[2px] bg-gradient-to-r from-[#800020] via-transparent to-[#800020] opacity-80"
         >
           {/* Unutrašnji prazan krug koji drži liniju tankom */}
           <div className="w-full h-full bg-black rounded-full" />

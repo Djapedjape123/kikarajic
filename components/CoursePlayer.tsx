@@ -42,7 +42,7 @@ export default function CoursePlayer({ course }: { course: Course }) {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
-            <div className="p-[1px] rounded-[1.5rem] bg-gradient-to-tr from-[#f09433]/40 via-white/10 to-[#bc1888]/40 shadow-[0_0_60px_rgba(188,24,136,0.15)]">
+            <div className="p-[1px] rounded-[1.5rem] bg-gradient-to-tr from-[#800020]/40 via-white/10 to-[#800020]/40 shadow-[0_0_60px_rgba(128,0,32,0.15)]">
               <div className="relative aspect-video rounded-[1.5rem] overflow-hidden bg-black">
                 <iframe
                   key={lesson.driveFileId}
@@ -72,7 +72,7 @@ export default function CoursePlayer({ course }: { course: Course }) {
 
             {/* UPUTSTVO */}
             <div className="mt-6 max-w-2xl mx-auto bg-white/5 border border-white/10 rounded-xl p-4 flex items-start gap-3">
-              <Info size={18} className="text-[#f09433] shrink-0 mt-0.5" />
+              <Info size={18} className="text-[#800020] shrink-0 mt-0.5" />
               <p className="text-sm text-stone-400 font-light leading-relaxed">
                 {activeLang === "SR"
                   ? "Video je dostupan samo za Google nalog koji ste uneli u prijavi. Ako vidite poruku „Potreban je pristup“, prijavite se tim nalogom u Google-u i osvežite stranicu."
@@ -99,7 +99,7 @@ export default function CoursePlayer({ course }: { course: Course }) {
                     onClick={() => setActiveIdx(idx)}
                     className={`flex items-center gap-3 text-left px-3 py-3 rounded-xl text-sm transition-colors ${
                       idx === activeIdx
-                        ? "bg-gradient-to-tr from-[#f09433] to-[#bc1888] text-white"
+                        ? "bg-gradient-to-tr from-[#800020] to-[#6b1d5c] text-white"
                         : "text-stone-400 hover:bg-white/10 hover:text-white"
                     }`}
                   >

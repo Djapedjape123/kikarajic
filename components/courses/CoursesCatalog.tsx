@@ -72,7 +72,7 @@ export default function CoursesCatalog() {
               onClick={() => setFilterLang(tab as "ALL" | "SR" | "EN")}
               className={`px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${
                 filterLang === tab 
-                  ? "bg-gradient-to-tr from-[#f09433] to-[#bc1888] text-white shadow-lg" 
+                  ? "bg-gradient-to-tr from-[#800020] to-[#6b1d5c] text-white shadow-lg" 
                   : "text-stone-400 hover:text-white"
               }`}
             >
@@ -135,7 +135,7 @@ export default function CoursesCatalog() {
                   </button>
                   <button 
                     onClick={() => setSignupModalCourse(course)}
-                    className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-tr from-[#f09433] to-[#bc1888] text-white font-medium hover:shadow-[0_0_20px_rgba(188,24,136,0.4)] transition-all"
+                    className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-tr from-[#800020] to-[#6b1d5c] text-white font-medium hover:shadow-[0_0_20px_rgba(128,0,32,0.4)] transition-all"
                   >
                     <FaPlayCircle />
                     {activeLang === "SR" ? "Prijavi se" : "Enroll"}
@@ -170,7 +170,7 @@ export default function CoursesCatalog() {
               {/* Dugme za zatvaranje */}
               <button 
                 onClick={() => setInfoModalCourse(null)}
-                className="absolute top-4 right-4 z-10 w-10 h-10 bg-black/40 rounded-full flex items-center justify-center text-white hover:bg-[#bc1888] transition-colors"
+                className="absolute top-4 right-4 z-10 w-10 h-10 bg-black/40 rounded-full flex items-center justify-center text-white hover:bg-[#800020] transition-colors"
               >
                 <FaTimes />
               </button>
@@ -193,7 +193,7 @@ export default function CoursesCatalog() {
                 <ul className="space-y-3 mb-8">
                   {infoModalCourse.includes[activeLang].map((item, idx) => (
                     <li key={idx} className="flex items-center gap-3 text-stone-400 font-light">
-                      <FaCheck className="text-[#f09433]" size={14} />
+                      <FaCheck className="text-[#800020]" size={14} />
                       {item}
                     </li>
                   ))}
@@ -204,7 +204,7 @@ export default function CoursesCatalog() {
                     setSignupModalCourse(infoModalCourse); // Otvara formu
                     setInfoModalCourse(null); // Zatvara info modal
                   }}
-                  className="w-full py-4 rounded-xl bg-gradient-to-tr from-[#f09433] to-[#bc1888] text-white font-medium text-lg hover:shadow-lg transition-all"
+                  className="w-full py-4 rounded-xl bg-gradient-to-tr from-[#800020] to-[#6b1d5c] text-white font-medium text-lg hover:shadow-lg transition-all"
                 >
                   {activeLang === "SR" ? "Zakaži i plati odmah" : "Enroll and pay now"}
                 </button>
@@ -234,7 +234,7 @@ export default function CoursesCatalog() {
             >
               <button 
                 onClick={() => setSignupModalCourse(null)}
-                className="absolute top-4 right-4 z-10 w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-white hover:bg-[#bc1888] transition-colors"
+                className="absolute top-4 right-4 z-10 w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-white hover:bg-[#800020] transition-colors"
               >
                 <FaTimes />
               </button>
