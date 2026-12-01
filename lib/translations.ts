@@ -11,7 +11,7 @@ export const translations = {
       services: 'Usluge',
       educations: 'Edukacije',
       studio: 'Studio',
-      kursevi: 'Kursevi'
+      kursevi: 'Online kursevi'
     },
     // opisi za Google rezultate (meta description), do ~155 znakova
     seo: {
@@ -31,7 +31,7 @@ export const translations = {
     hero: {
       subtitle: 'Otkrijte svoju savršenu verziju uz profesionalno šminkanje, frizure i premium sprej ten tretmane.',
       bookBtn: 'Zakaži termin',
-      workshopBtn: 'WorkShop Prijave'
+      coursesBtn: 'Online kursevi'
     },
     // statistika
     stats: {
@@ -89,7 +89,7 @@ export const translations = {
       hairstyles: 'Formal Hairstyles',
       educations: 'Educations',
       studio: 'Studio',
-      kursevi:'Courses'
+      kursevi:'Online Courses'
     },
     seo: {
       homeTitle: "Kika Rajić Studio | Makeup, Hairstyling & Spray Tan, Novi Sad",
@@ -104,7 +104,7 @@ export const translations = {
     hero: {
       subtitle: 'Discover your perfect version with professional makeup, hairstyling, and premium spray tan treatments.',
       bookBtn: 'Book an Appointment',
-      workshopBtn: 'WorkShop Signups'
+      coursesBtn: 'Online Courses'
     },
     
     stats: {
