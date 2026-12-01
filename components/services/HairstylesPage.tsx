@@ -98,9 +98,8 @@ function Collage({
             type="button"
             onClick={(event) => onOpen(i, event)}
             // na desktopu su pločice blago nakrivljene i ispravljaju se na hover
-            className={`group relative block aspect-[3/4] w-full cursor-zoom-in overflow-hidden rounded-[1.5rem] bg-stone-800 shadow-2xl ring-1 ring-white/10 transition-transform duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A373] lg:hover:rotate-0 ${
-              i % 2 === 1 ? "lg:rotate-2" : "lg:-rotate-2"
-            }`}
+            className={`group relative block aspect-[3/4] w-full cursor-zoom-in overflow-hidden rounded-[1.5rem] bg-stone-800 shadow-2xl ring-1 ring-white/10 transition-transform duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A373] lg:hover:rotate-0 ${i % 2 === 1 ? "lg:rotate-2" : "lg:-rotate-2"
+              }`}
           >
             <img
               src={optimizeCloudinaryUrl(style.src, 600)}

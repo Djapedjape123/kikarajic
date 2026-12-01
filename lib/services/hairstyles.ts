@@ -4,7 +4,7 @@ import type { Language } from "@/lib/translations";
 // Tekst nije u translations.ts jer taj fajl ide u JS svake stranice (učitava ga LanguageContext u layoutu).
 
 // TODO: zameniti Instagram nalogom hair stylist-a kad bude poznat (za sada Kikin nalog)
-export const HAIRSTYLES_BOOKING_URL = "https://ig.me/m/kikarajic";
+export const HAIRSTYLES_BOOKING_URL = "https://ig.me/m/bykrisstin";
 
 // 4 vrste frizura za kolaž u hero-u; redosled mora da prati `styles` u tekstu ispod
 export const HAIRSTYLE_IMAGES = [
