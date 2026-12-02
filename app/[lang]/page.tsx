@@ -34,7 +34,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       email: "rajickristina.ns@gmail.com",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Bore Prodanovića 1A",
+        streetAddress: "Ćirpanova 42",
         addressLocality: "Novi Sad",
         addressCountry: "RS",
       },

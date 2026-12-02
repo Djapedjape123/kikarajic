@@ -94,7 +94,7 @@ export default function LocationSection() {
 
             {/* Dugme za navigaciju */}
             <motion.a 
-              href="https://www.google.com/maps/dir//Bore+Prodanovića+1A,+Novi+Sad"
+              href="https://www.google.com/maps/dir//Ćirpanova+42,+Novi+Sad"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}
@@ -125,7 +125,7 @@ export default function LocationSection() {
                 loading="lazy"
                 allowFullScreen
                 referrerPolicy="no-referrer-when-downgrade"
-                src="https://maps.google.com/maps?q=Bore%20Prodanovi%C4%87a%201A,%20Novi%20Sad&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=%C4%86irpanova%2042,%20Novi%20Sad&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 className="transition-all duration-700 grayscale-[20%] contrast-[1.1]" // Blagi filter na mapi da izgleda luksuznije
               ></iframe>
             )}
